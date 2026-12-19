@@ -4,6 +4,8 @@
   <a href="https://warhol.trade"><img alt="Live at warhol.trade" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/live.svg"></a>
   <a href="https://warhol.trade/mcp"><img alt="MCP connector" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/mcp.svg"></a>
   <a href="https://warhol.trade/app"><img alt="Open the wallet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/wallet.svg"></a>
+  <a href="https://github.com/warhol-trade/warhol#add-it-in-30-seconds"><img alt="Works in Claude" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/claude.svg"></a>
+  <a href="https://github.com/warhol-trade/warhol#add-it-in-30-seconds"><img alt="Works in ChatGPT" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/chatgpt.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#chains"><img alt="Solana mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/solana.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#chains"><img alt="BNB Chain mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/bnb.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#data-sources"><img alt="Data by CoinGecko" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/coingecko.svg"></a>
