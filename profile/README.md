@@ -21,7 +21,7 @@
   </picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metrics.warhol.trade/kpis-dark.svg"><img src="https://metrics.warhol.trade/kpis-light.svg" alt="Warhol live: users, trades, volume, AI tool calls"></picture></p>
+<p align="center"><a href="https://metrics.warhol.trade"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metrics.warhol.trade/kpis-dark.svg"><img src="https://metrics.warhol.trade/kpis-light.svg" alt="Warhol live: users, trades, volume, AI tool calls"></picture></a></p>
 
 ### Try it
 
