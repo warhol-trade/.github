@@ -4,7 +4,6 @@
   <a href="https://warhol.trade"><img alt="Live at warhol.trade" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/live.svg"></a>
   <a href="https://warhol.trade/mcp"><img alt="MCP connector" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/mcp.svg"></a>
   <a href="https://warhol.trade/app"><img alt="Open the wallet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/wallet.svg"></a>
-  <a href="https://github.com/warhol-trade/warhol#status"><img alt="Status: beta" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/beta.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#chains"><img alt="Solana mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/solana.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#chains"><img alt="BNB Chain mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/bnb.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#data-sources"><img alt="Data by CoinGecko" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/coingecko.svg"></a>
@@ -15,12 +14,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/warhol-trade/warhol/main/public/showcase/gap-dark.webp">
-    <img src="https://raw.githubusercontent.com/warhol-trade/warhol/main/public/showcase/gap-light.webp" width="88%" alt="Claude asking Warhol where World's prediction market and Phoenix's perps disagree on BTC">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/warhol-trade/warhol/main/apps/web/public/showcase/hertzflow-dark.webp">
+    <img src="https://raw.githubusercontent.com/warhol-trade/warhol/main/apps/web/public/showcase/hertzflow-light.webp" width="88%" alt="Claude opening a 3x BTC long on HertzFlow, BNB Chain, through Warhol">
   </picture>
 </p>
 
-<p align="center"><b>87</b> users · <b>283</b> trades · <b>$2,418</b> volume · <b>1,183</b> AI tool calls<br><sub>Live at <a href="https://metrics.warhol.trade">metrics.warhol.trade</a> (as of 20 December 2026)</sub></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://metrics.warhol.trade/kpis-dark.svg"><img src="https://metrics.warhol.trade/kpis-light.svg" alt="Warhol live: users, trades, volume, AI tool calls"></picture></p>
 
 ### Try it
 
@@ -52,5 +51,3 @@ Every move becomes a card with the amount, the chain, fees and your limits. Warh
 | Repository | What it is |
 |---|---|
 | [**warhol**](https://github.com/warhol-trade/warhol) | The MCP server, the signer, the intent engine, in-chat cards, the Warhol Router contract, and the [warhol.trade](https://warhol.trade) site and dashboard. Start with the [README](https://github.com/warhol-trade/warhol#readme); agents can read [AGENTS.md](https://github.com/warhol-trade/warhol/blob/main/AGENTS.md). Live mainnet runs are in [docs/TESTS.md](https://github.com/warhol-trade/warhol/blob/main/docs/TESTS.md) |
-
-<sub>Started on 3 December 2026 at the Solana Perps &amp; Prediction Markets and CoinGecko × Superteam Long Tail hackathons; now on Solana, BNB Chain and six more chains. Beta: keep small amounts.</sub>
