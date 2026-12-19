@@ -5,12 +5,13 @@
   <a href="https://warhol.trade/mcp"><img alt="MCP connector" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/mcp.svg"></a>
   <a href="https://warhol.trade/app"><img alt="Open the wallet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/wallet.svg"></a>
   <a href="https://github.com/warhol-trade/warhol#status"><img alt="Status: beta" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/beta.svg"></a>
-  <a href="https://github.com/warhol-trade/warhol#how-solana-is-used"><img alt="Solana mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/solana.svg"></a>
-  <a href="https://github.com/warhol-trade/warhol#how-coingecko-is-used"><img alt="Data by CoinGecko" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/coingecko.svg"></a>
+  <a href="https://github.com/warhol-trade/warhol#chains"><img alt="Solana mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/solana.svg"></a>
+  <a href="https://github.com/warhol-trade/warhol#chains"><img alt="BNB Chain mainnet" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/bnb.svg"></a>
+  <a href="https://github.com/warhol-trade/warhol#data-sources"><img alt="Data by CoinGecko" src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/badges/coingecko.svg"></a>
 </p>
 
-<h3 align="center">A Solana wallet for Claude and ChatGPT.</h3>
-<p align="center">Your AI researches any coin on any chain and trades on Solana: Phoenix perps, World prediction markets, Jupiter, Kamino, pump.fun.<br><b>It prepares every move. You hold Confirm on a card, right in the chat.</b></p>
+<h3 align="center">One MCP for all of crypto. A wallet inside Claude and ChatGPT.</h3>
+<p align="center">Your AI researches any coin on any chain and acts on Solana, BNB Chain and six more chains, across 60+ apps:<br>perps, swaps, prediction markets, lending, staking, launches and automations.<br><b>It prepares every move. You hold Confirm on a card, right in the chat.</b></p>
 
 <p align="center">
   <picture>
@@ -19,6 +20,8 @@
   </picture>
 </p>
 
+<p align="center"><b>87</b> users · <b>283</b> trades · <b>$2,418</b> volume · <b>1,183</b> AI tool calls<br><sub>Live at <a href="https://metrics.warhol.trade">metrics.warhol.trade</a> (as of 20 December 2026)</sub></p>
+
 ### Try it
 
 | Where | How |
@@ -26,30 +29,28 @@
 | **Claude** | Settings → Connectors → Add custom connector → `https://warhol.trade/mcp` |
 | **Claude Code** | `claude mcp add --transport http warhol https://warhol.trade/mcp` |
 | **ChatGPT** | Settings → Apps → Developer mode → Create app → `https://warhol.trade/mcp` |
-| **Your wallet** | [warhol.trade/app](https://warhol.trade/app): sign in with Google, X, email or a Solana wallet |
+| **Your wallet** | [warhol.trade/app](https://warhol.trade/app): sign in with Google, X, email, a Solana wallet or an EVM wallet |
 
 ### What it does
 
 | | |
 |---|---|
-| **Research** | CoinGecko trending coins and pools on any chain, token data, charts with SMA, EMA, Bollinger, VWAP, RSI and MACD. Every number has a source and a time |
-| **Perps** | 115+ Phoenix markets (crypto, memecoins, stocks, gold) with leverage, take profit and stop loss |
-| **Prediction markets** | World: BTC, ETH, SOL, XRP and HYPE up or down every 5, 15 and 60 minutes, plus sports, politics and more. From $1, sell any time |
-| **World vs Phoenix** | World's odds next to what Phoenix's perp market implies for the same coin and window, with the gap and the cheap side. Then a World bet and a Phoenix perp on one card, one Confirm |
-| **Trade and earn** | Jupiter swaps, limit and stop orders, DCA; liquid staking; Kamino lending; pump.fun launches |
-| **Automations** | Perp DCA, entries on a price or a % move, stop loss, take profit and trailing stops, scheduled launches, recurring bets. Approve once; every round stays inside your limits |
-| **Money in and out** | Solana directly or six EVM chains through Relay; send to any Solana address, shown in full on the card |
+| **Research** | Trending coins and pools on any chain, token data, charts with indicators, crypto news, 313 BNB Chain projects, the best yields for what you hold. Every number has a source and a time |
+| **Perps** | Phoenix (115+ markets on Solana), Aster and HertzFlow on BNB Chain, with leverage, take profit and stop loss |
+| **Prediction markets** | World on Solana; predict.fun, 42, Myriad and Probable on BNB Chain. World vs Phoenix shows where the crowd and the perp market disagree, then one card places both |
+| **Trade and earn** | Jupiter, PancakeSwap and Relay swaps and bridges, limit orders, DCA, tokenized stocks; Kamino, Venus, Lista and Aave lending; SOL and BNB staking |
+| **Launch** | pump.fun, Four.meme and Flap, with a logo your AI draws |
+| **Automations** | Perp DCA, entries and exits on a price or a move, trailing stops, scheduled launches, recurring bets. Approve once; every round stays inside your limits |
+| **Money in and out** | One Solana address and one EVM address for BNB Chain, Base, Ethereum, Arbitrum, Optimism, Polygon and Robinhood Chain; send to any address, shown in full on the card |
 
 ### The AI prepares. You sign.
 
-Every move becomes a card with the amount, fees and your limits. Warhol checks it first: per-trade and daily limits, app switches, a leverage cap, a price check against CoinGecko, price impact, and for World bets enough time before the close and a sane price. Only the card can confirm, with a one-time token the model never sees. Quotes last two minutes and are checked again when you confirm.
-
-<p align="center"><a href="https://github.com/warhol-trade/warhol#architecture"><img src="https://raw.githubusercontent.com/warhol-trade/warhol/main/docs/img/arch.png" alt="How Warhol works" width="760"></a></p>
+Every move becomes a card with the amount, the chain, fees and your limits. Warhol checks it first: per-trade and daily limits, app switches, a leverage cap, a price check against CoinGecko, price impact and liquidity. Only the card can confirm, with a one-time token the model never sees. Keys sit in a separate signer that signs only a confirmed move of that user, inside their limits.
 
 ### Repositories
 
 | Repository | What it is |
 |---|---|
-| [**warhol**](https://github.com/warhol-trade/warhol) | The MCP server, wallet and intent engine, in-chat cards, and the [warhol.trade](https://warhol.trade) site and dashboard. Start with the [README](https://github.com/warhol-trade/warhol#readme); agents can read [AGENTS.md](https://github.com/warhol-trade/warhol/blob/main/AGENTS.md). Live mainnet runs are in [docs/TESTS.md](https://github.com/warhol-trade/warhol/blob/main/docs/TESTS.md) |
+| [**warhol**](https://github.com/warhol-trade/warhol) | The MCP server, the signer, the intent engine, in-chat cards, the Warhol Router contract, and the [warhol.trade](https://warhol.trade) site and dashboard. Start with the [README](https://github.com/warhol-trade/warhol#readme); agents can read [AGENTS.md](https://github.com/warhol-trade/warhol/blob/main/AGENTS.md). Live mainnet runs are in [docs/TESTS.md](https://github.com/warhol-trade/warhol/blob/main/docs/TESTS.md) |
 
-<sub>Built on Solana mainnet from 3 to 8 December 2026 for the Solana Perps &amp; Prediction Markets and the CoinGecko × Superteam Long Tail hackathons. Beta: keep small amounts.</sub>
+<sub>Started on 3 December 2026 at the Solana Perps &amp; Prediction Markets and CoinGecko × Superteam Long Tail hackathons; now on Solana, BNB Chain and six more chains. Beta: keep small amounts.</sub>
