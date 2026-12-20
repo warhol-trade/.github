@@ -52,4 +52,4 @@ Every move becomes a card with the amount, the chain, fees and your limits. Warh
 
 | Repository | What it is |
 |---|---|
-| [**warhol**](https://github.com/warhol-trade/warhol) | The MCP server, the signer, the intent engine, in-chat cards, the Warhol Router contract, and the [warhol.trade](https://warhol.trade) site and dashboard. Start with the [README](https://github.com/warhol-trade/warhol#readme); agents can read [AGENTS.md](https://github.com/warhol-trade/warhol/blob/main/AGENTS.md). Live mainnet runs are in [docs/TESTS.md](https://github.com/warhol-trade/warhol/blob/main/docs/TESTS.md) |
+| [**warhol**](https://github.com/warhol-trade/warhol) | The MCP server, the signer, the intent engine, in-chat cards, and the [warhol.trade](https://warhol.trade) site and dashboard. Start with the [README](https://github.com/warhol-trade/warhol#readme); agents can read [AGENTS.md](https://github.com/warhol-trade/warhol/blob/main/AGENTS.md). Live mainnet runs are in [docs/TESTS.md](https://github.com/warhol-trade/warhol/blob/main/docs/TESTS.md) |
